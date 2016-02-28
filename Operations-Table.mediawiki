@@ -1,14 +1,9 @@
 {| border="1" style="text-align:center;" | class="wikitable sortable"
 |-
 !Name/Link!!OpCode!!Parameters
-|-
-|Load|| || 
-|-
-|Unload|| || 
-|-
-|Random Number Generation|| || 
-|-
-|Product|| || 
-|-
-|Addition|| || 
+{{Operations Table Row|name=Load}}
+{{Operations Table Row|name=Unload}}
+{{Operations Table Row|name=Random Number Generation}}
+{{Operations Table Row|name=Addition}}
+{{Operations Table Row|name=Product}}
 |}
