@@ -1,5 +1,4 @@
 {| border="1" style="text-align:center;" | class="wikitable sortable"
-|+ Sortable table
 |-
 !Name/Link!!OpCode!!Parameters
 |-
