@@ -1,14 +1,16 @@
 {| border="1" style="text-align:center;" | class="wikitable sortable"
 |-
-!Name/Link!!OpCode!!Parameters
+!Name/Link!!OpCode!!Parameters!!Matrix Compute Period!!
 |-
-|[[Operation-Load|Load]]|| || |
+|[[Operation-Load|Load]]|| || ||
 |-
-|[[Operation-Unload|Unload]]|| || |
+|[[Operation-Unload|Unload]]|| || ||Request|
 |-
-|[[Operation-Random Number Generation|Random Number Generation]]|| || |
+|[[Operation-Random Number Generation|Random Number Generation]]|| || ||Request|
 |-
-|[[Operation-Addition|Addition]]|| || |
+|[[Operation-Addition|Addition]]|| || ||Load|
 |-
-|[[Operation-Product|Product]]|| || |
+|[[Operation-Product|Product]]|| || ||Load|
+|-
+|[[Operation-Dot-Product|Dot-Product]]|| || ||Request|
 |}
