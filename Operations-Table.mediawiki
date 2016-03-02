@@ -10,6 +10,10 @@
 |-
 |[[Operation-Random Number Generation|Random Number Generation]]||???||No-Parameters||Request
 |-
+|[[Operation-Mean|Mean]]||???||Matrix ID/Discrete Values||Load
+|-
+|[[Operation-Standard Deviation|Standard Deviation]]||???||Matrix ID/Discrete Values||Load
+|-
 |[[Operation-Addition|Addition]]||???||Matrix ID/Discrete Values||Load
 |-
 |[[Operation-Product|Product]]||???||Matrix ID/Discrete Values||Load
