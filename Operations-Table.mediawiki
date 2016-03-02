@@ -12,7 +12,7 @@
 |-
 |[[Operation-Addition|Addition]]||???||Matrix ID/Discrete Values||Load|
 |-
-|[[Operation-Product|Product]]|???||Matrix ID/Discrete Values||Load|
+|[[Operation-Product|Product]]||???||Matrix ID/Discrete Values||Load||
 |-
-|[[Operation-Dot-Product|Dot-Product]]||???||Matrix ID||Request|
+|[[Operation-Dot-Product|Dot-Product]]||???||Matrix ID||Request||
 |}
