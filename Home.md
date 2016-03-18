@@ -5,3 +5,8 @@ This is currently our Senior Design Project at Western Michigan University for t
 * [[Installation Instructions]]
 * [[Code Description]]
 * [[Operations Table]]
+
+
+***
+Why Elmo? Because Elmo helps you learn.
+![](https://upload.wikimedia.org/wikipedia/en/7/74/Elmo_from_Sesame_Street.gif)
