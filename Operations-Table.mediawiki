@@ -1,22 +1,6 @@
-{| border="1" style="text-align:center;" | class="wikitable sortable"
-|-
-!Name/Link!!OpCode!!Parameters!!Matrix Compute Period!!
-|-
-|[[Operation-Load|Load]]||???||Matrix ID,Size||Request
-|-
-|[[Operation-Append|Append]]||???||Matrix ID,Value||Request
-|-
-|[[Operation-Unload|Unload]]||???||Matrix ID||Request
-|-
-|[[Operation-Random Number Generation|Random Number Generation]]||???||No-Parameters||Request
-|-
-|[[Operation-Mean|Mean]]||???||Matrix ID/Discrete Values||Load
-|-
-|[[Operation-Standard Deviation|Standard Deviation]]||???||Matrix ID/Discrete Values||Load
-|-
-|[[Operation-Addition|Addition]]||???||Matrix ID/Discrete Values||Load
-|-
-|[[Operation-Product|Product]]||???||Matrix ID/Discrete Values||Load
-|-
-|[[Operation-Dot-Product|Dot-Product]]||???||Matrix ID||Request
-|}
+*[[Operation-Mean|Mean]]
+*[[Operation-Compare (Less Than)|Compare (Less Than)]]
+*[[Operation-Square Root|Square Root]]
+*[[Operation-Sum|Sum]]
+*[[Operation-Square|Square]]
+*[[Operation-Subtraction|Subtraction]]
